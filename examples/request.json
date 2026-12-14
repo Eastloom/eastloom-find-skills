@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "task": "为中文企业官网挑选可离线使用、无需付费API的SEO检查Skill",
+  "required_capabilities": [
+    "seo-audit"
+  ],
+  "offline_required": true,
+  "free_required": true,
+  "as_of": "2026-12-14",
+  "max_age_days": 30,
+  "installed_ids": [
+    "synthetic/local-audit:skills/site-check"
+  ]
+}
