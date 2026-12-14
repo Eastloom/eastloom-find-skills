@@ -1,0 +1,40 @@
+{
+  "repository": "https://github.com/vercel-labs/skills",
+  "fixed_commit": "5a6667828c196eb777dd1dc55189464b6f08a333",
+  "retrieved_at": "2026-12-14T18:12:36.287520+08:00",
+  "files": [
+    {
+      "saved_as": "find-skills.original.md",
+      "path": "skills/find-skills/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/vercel-labs/skills/5a6667828c196eb777dd1dc55189464b6f08a333/skills/find-skills/SKILL.md",
+      "blob_url": "https://github.com/vercel-labs/skills/blob/5a6667828c196eb777dd1dc55189464b6f08a333/skills/find-skills/SKILL.md",
+      "bytes": 5472,
+      "sha256": "c00eeea0e13e74fe4a9d84ba0a8542205a1b736d65f13134fe1a6647eb14976f",
+      "git_blob_sha1": "a41bdd074bb587afd861332cf2f473f3154de4d7"
+    },
+    {
+      "saved_as": "LICENSE",
+      "path": "LICENSE",
+      "raw_url": "https://raw.githubusercontent.com/vercel-labs/skills/5a6667828c196eb777dd1dc55189464b6f08a333/LICENSE",
+      "blob_url": "https://github.com/vercel-labs/skills/blob/5a6667828c196eb777dd1dc55189464b6f08a333/LICENSE",
+      "bytes": 1069,
+      "sha256": "661142e53c313d2bb5e1b055f5c0a39001450ff1b5e27b89dc4bc7de9a6352ca",
+      "git_blob_sha1": "eabe3008f6c0275929faa8b07d406e82717648cc"
+    }
+  ],
+  "cli_package": {
+    "name": "skills",
+    "version": "1.11.0",
+    "engines": {
+      "node": ">=22.20.0"
+    },
+    "license": "MIT",
+    "package_json_sha256": "3f1aa237c259754ef50701a926107acb2df523a381968bbc4ac92b14571f3140"
+  },
+  "skill_file_last_commit": {
+    "sha": "773fb2c7bbf16781670a3520affc4abd0c6151ae",
+    "date": "2026-07-10T20:54:38Z",
+    "subject": "docs(find-skills): remove redundant check command",
+    "url": "https://github.com/vercel-labs/skills/commit/773fb2c7bbf16781670a3520affc4abd0c6151ae"
+  }
+}
