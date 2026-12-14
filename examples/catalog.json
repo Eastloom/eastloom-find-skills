@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "data_kind": "synthetic",
+  "candidates": [
+    {
+      "name": "已装本地检查示例",
+      "description": "独立合成的教学元数据，不指向实际技能或真实安装统计。",
+      "repo": "synthetic/local-audit",
+      "path": "skills/site-check",
+      "capabilities": [
+        "seo-audit"
+      ],
+      "license": "MIT",
+      "license_verified": true,
+      "source_reviewed": true,
+      "offline": true,
+      "cost": "free",
+      "checked_on": "2026-12-14",
+      "metrics": [
+        {
+          "registry": "synthetic-installs",
+          "kind": "installs",
+          "scope": "skill",
+          "count": 1200,
+          "observed_on": "2026-12-13",
+          "source_url": "https://example.com/synthetic/local-audit-installs"
+        }
+      ]
+    },
+    {
+      "name": "已装本地检查示例",
+      "description": "独立合成的教学元数据，不指向实际技能或真实安装统计。",
+      "repo": "Synthetic/LOCAL-AUDIT",
+      "path": "skills/site-check",
+      "capabilities": [
+        "seo-audit"
+      ],
+      "license": "MIT",
+      "license_verified": true,
+      "source_reviewed": true,
+      "offline": true,
+      "cost": "free",
+      "checked_on": "2026-12-13",
+      "metrics": [
+        {
+          "registry": "synthetic-downloads",
+          "kind": "downloads",
+          "scope": "repository",
+          "count": 3000,
+          "observed_on": "2026-12-14",
+          "source_url": "https://example.com/synthetic/local-audit-downloads"
+        }
+      ]
+    },
+    {
+      "name": "无热度统计的检查示例",
+      "description": "独立合成的教学元数据，不指向实际技能或真实安装统计。",
+      "repo": "synthetic/document-tools",
+      "path": "skills/site-check",
+      "capabilities": [
+        "seo-audit"
+      ],
+      "license": "MIT",
+      "license_verified": true,
+      "source_reviewed": true,
+      "offline": true,
+      "cost": "free",
+      "checked_on": "2026-12-14",
+      "metrics": []
+    },
+    {
+      "name": "依赖付费API的检查示例",
+      "description": "独立合成的教学元数据，不指向实际技能或真实安装统计。",
+      "repo": "synthetic/paid-cloud",
+      "path": "skills/site-check",
+      "capabilities": [
+        "seo-audit"
+      ],
+      "license": "MIT",
+      "license_verified": true,
+      "source_reviewed": true,
+      "offline": false,
+      "cost": "paid",
+      "checked_on": "2026-12-14",
+      "metrics": []
+    },
+    {
+      "name": "运行条件待核示例",
+      "description": "独立合成的教学元数据，不指向实际技能或真实安装统计。",
+      "repo": "synthetic/runtime-unknown",
+      "path": "skills/site-check",
+      "capabilities": [
+        "seo-audit"
+      ],
+      "license": "MIT",
+      "license_verified": true,
+      "source_reviewed": true,
+      "offline": null,
+      "cost": "unknown",
+      "checked_on": "2026-12-14",
+      "metrics": []
+    },
+    {
+      "name": "许可待核示例",
+      "description": "独立合成的教学元数据，不指向实际技能或真实安装统计。",
+      "repo": "synthetic/license-unknown",
+      "path": "skills/site-check",
+      "capabilities": [
+        "seo-audit"
+      ],
+      "license": null,
+      "license_verified": false,
+      "source_reviewed": true,
+      "offline": true,
+      "cost": "free",
+      "checked_on": "2026-12-14",
+      "metrics": []
+    },
+    {
+      "name": "同一来源矛盾声明示例",
+      "description": "独立合成的教学元数据，不指向实际技能或真实安装统计。",
+      "repo": "synthetic/conflicting",
+      "path": "skills/site-check",
+      "capabilities": [
+        "seo-audit"
+      ],
+      "license": "MIT",
+      "license_verified": true,
+      "source_reviewed": true,
+      "offline": true,
+      "cost": "free",
+      "checked_on": "2026-12-14",
+      "metrics": []
+    },
+    {
+      "name": "同一来源矛盾声明示例",
+      "description": "独立合成的教学元数据，不指向实际技能或真实安装统计。",
+      "repo": "synthetic/conflicting",
+      "path": "skills/site-check",
+      "capabilities": [
+        "seo-audit"
+      ],
+      "license": "MIT",
+      "license_verified": true,
+      "source_reviewed": true,
+      "offline": false,
+      "cost": "free",
+      "checked_on": "2026-12-14",
+      "metrics": []
+    },
+    {
+      "name": "元数据核对过期示例",
+      "description": "独立合成的教学元数据，不指向实际技能或真实安装统计。",
+      "repo": "synthetic/stale-evidence",
+      "path": "skills/site-check",
+      "capabilities": [
+        "seo-audit"
+      ],
+      "license": "MIT",
+      "license_verified": true,
+      "source_reviewed": true,
+      "offline": true,
+      "cost": "free",
+      "checked_on": "2026-11-01",
+      "metrics": []
+    },
+    {
+      "name": "能力不匹配的高热度示例",
+      "description": "独立合成的教学元数据，不指向实际技能或真实安装统计。",
+      "repo": "synthetic/unrelated-video",
+      "path": "skills/site-check",
+      "capabilities": [
+        "video-generation"
+      ],
+      "license": "MIT",
+      "license_verified": true,
+      "source_reviewed": true,
+      "offline": true,
+      "cost": "free",
+      "checked_on": "2026-12-14",
+      "metrics": [
+        {
+          "registry": "synthetic-installs",
+          "kind": "installs",
+          "scope": "skill",
+          "count": 900000,
+          "observed_on": "2026-12-14",
+          "source_url": "https://example.com/synthetic/unrelated-video"
+        }
+      ]
+    }
+  ]
+}
