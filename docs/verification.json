@@ -1,0 +1,52 @@
+{
+  "project": "eastloom-find-skills",
+  "version": "0.1.0",
+  "executed_on": "2026-12-14",
+  "metadata_as_of": "2026-12-14",
+  "python": "3.12.14",
+  "scope": "synthetic local metadata only; no candidate execution, model call or security certification",
+  "tests": {
+    "command": "python3 -m unittest discover -s tests -v",
+    "count": 34,
+    "passed": 34
+  },
+  "example": {
+    "python": "3.12.14",
+    "cli_exit": 0,
+    "repeat_exit": 0,
+    "repeated_bytes_equal": true,
+    "summary": {
+      "input_records": 10,
+      "unique_candidates": 8,
+      "reuse": 1,
+      "shortlist": 1,
+      "needs_review": 4,
+      "excluded": 2
+    },
+    "duplicates_merged": 2,
+    "report_review": "pending",
+    "files": {
+      "request.json": {
+        "bytes": 339,
+        "sha256": "c6c3f92c71f96e80175ad24cb01cd1fad58424b94ad043e7efd271ad9f7474e4"
+      },
+      "catalog.json": {
+        "bytes": 5660,
+        "sha256": "d51e471ceb6d54e20cedc10555ba2e210a94547baee2c5c8ddd9ae611cbce740"
+      },
+      "shortlist.json": {
+        "bytes": 8184,
+        "sha256": "36bf36a43006359818bd222657858bb893732611d4bb896afdb85a4d6752f0d5"
+      },
+      "shortlist.md": {
+        "bytes": 5078,
+        "sha256": "5fb1b83baab143ddad408cbef251a6660289a2083ead60e5696bac8d36b6d3d1"
+      }
+    },
+    "test_count": 34,
+    "test_exit": 0,
+    "script_sha256": "de1895b3537dcff66673bdbc975924e3f76ecc7fe3c17a2ec201245ea6095037",
+    "tests_sha256": "1be0f764daa4eaaad96d95d83fff001dc8af696b07685cb3e8bc7ee3e2fae6b9"
+  },
+  "helper_sha256": "de1895b3537dcff66673bdbc975924e3f76ecc7fe3c17a2ec201245ea6095037"
+}
